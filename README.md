@@ -21,8 +21,8 @@ Keine Informationen Vorhanden
 
  1.8: Einverständnis für Fotos und Logo klären (Dürfen wir das Schullogo und die Fotos für das Projekt benutzen).  
 
+Keine Fotos benutzt und keine Verwendung des LOGOS (Einverständnis nicht benötigt)
+
  1.9: Ordner im Team anlegen (Alle gesammelten Texte und Bilder an einem Ort abspeichern). 
 
-
-
-
+GitHub
