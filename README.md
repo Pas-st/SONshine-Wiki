@@ -13,8 +13,8 @@ Ziel: Alle Texte, Links und Fotos über die 107. Oberschule sammeln, bevor wir a
 
 1.5: Infos zu GTAs (Welche Ganztags Angebote es gibt bzw. wie man sich anmeldet).
 
- 1.6: Infos zur Berufsorientierung sammeln (Praxisberater, Zukunftstage, Kooperationen). 
- Keine Informationen Vorhanden
+ 1.6: Infos zur Berufsorientierung sammeln (Praxisberater, Zukunftstage, Kooperationen).
+Keine Informationen Vorhanden
 
  1.7: Schulfotos machen oder heraussuchen (z.b. Bilder vom Gebäude, Schulhof).  
 
