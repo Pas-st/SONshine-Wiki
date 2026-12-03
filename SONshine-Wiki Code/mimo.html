@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SONshine Wiki</title>
+  </head>
+  <body>
+    <div id="content"></div>
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/Aq5WXmQQooo?autoplay=1&mute=1"
+      width="560"
+      height="315"
+      title="YouTube Video"
+      allow="autoplay; encrypted-media"
+      allowfullscreen
+    >
+    </iframe>
+
+    <script>
+      const url =
+        "https://raw.githubusercontent.com/Pas-st/SONshine-Wiki/refs/heads/Arbeitspaket-3-(Programmieren)/SONshine-Wiki%20Code/index.html"; //replace with https://www.google.com/
+      // https://raw.githubusercontent.com/Pas-st/SONshine-Wiki/refs/heads/Arbeitspaket-3-(Programmieren)/SONshine-Wiki%20Code/index.html
+
+      fetch(url)
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error("HTML konnte nicht geladen werden.");
+          }
+          return response.text();
+        })
+        .then((html) => {
+          document.open();
+          document.write(html);
+          document.close();
+        })
+        .catch((error) => {
+          document.getElementById("content").textContent =
+            "Fehler beim Laden: " + error.message;
+        });
+    </script>
+  </body>
+</html>
