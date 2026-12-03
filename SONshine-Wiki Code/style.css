@@ -361,3 +361,120 @@ footer {
         transition-duration: 0.01ms !important;
     }
 }
+
+#unterseiten {
+    flex: 1;
+    min-width: 0;
+}
+
+.icon-bar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background-color: #eeeeff;
+    border-radius: 12px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+.nav-links a {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 14px 5px;
+    border-radius: 10px;
+    color: #7777aa;
+    font-size: 15px;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a i {
+    font-size: 24px;
+}
+
+.nav-links a:hover {
+    background-color: #dadaff;
+    color: #747BFF;
+}
+
+.nav-links a.active {
+    border-radius: 10px;
+    background-color: #A1A7FF;
+    color: white;
+}
+
+.burger {
+    display: none;
+    padding: 12px 18px;
+    border: none;
+    background: transparent;
+    color: #747BFF;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.burger:focus-visible,
+.nav-links a:focus-visible {
+    outline: 3px solid #4e54bb;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    #headerTop {
+        flex-wrap: wrap;
+    }
+
+    #unterseiten {
+        display: flex;
+        flex: 1;
+        justify-content: flex-end;
+    }
+
+    .icon-bar {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        background-color: transparent;
+    }
+
+    .burger {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 8px;
+        border-radius: 12px;
+        background-color: #eeeeff;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 15px;
+        padding: 14px 20px;
+    }
+
+    .nav-links a i {
+        width: 25px;
+        text-align: center;
+    }
+}

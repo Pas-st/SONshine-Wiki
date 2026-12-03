@@ -1,10 +1,8 @@
 
 const pages = [
     { name: "Startseite", url: "index.html", icon: "fa-home" },
-    { name: "Mathematik", url: "mathematik.html", icon: "fa-calculator" },
-    { name: "Biologie", url: "biologie.html", icon: "fa-leaf" },
-    { name: "Informatik", url: "informatik.html", icon: "fa-code" },
-    { name: "Suche", url: "suche.html", icon: "fa-search" }
+    { name: "Lorem-Unterseite 1", url: "lorem-1.html", icon: "fa-book" },
+    { name: "Lorem-Unterseite 2", url: "lorem-2.html", icon: "fa-book" }
 ];
 
 const container = document.getElementById("unterseiten");

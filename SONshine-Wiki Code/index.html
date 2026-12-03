@@ -5,11 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SONshine Wiki</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Pas-st/SONshine-Wiki@Arbeitspaket-3-(Programmieren)/SONshine-Wiki%20Code/style.css">
+    <script>
+        const localCSS = document.createElement("link");
+
+        localCSS.rel = "stylesheet";
+        localCSS.href = "style.css";
+
+        localCSS.onerror = function () {
+            console.warn("Lokale style.css nicht gefunden. Lade CDN-Version.");
+
+            const cdnCSS = document.createElement("link");
+            cdnCSS.rel = "stylesheet";
+            cdnCSS.href =
+                "https://cdn.jsdelivr.net/gh/Pas-st/SONshine-Wiki@Arbeitspaket-3-(Programmieren)/SONshine-Wiki%20Code/style.css";
+
+            document.head.appendChild(cdnCSS);
+        };
+
+        document.head.appendChild(localCSS);
+    </script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="unterseiten/style.css">
-    <script src="unterseiten/main.js" defer></script>
+    <script src="main.js" defer></script>
 </head>
 
 <body>
@@ -23,15 +40,16 @@
         <div id="hero">
             <h1 id="motto">Gemeinsam lernen und stark in die Zukunft gehen.</h1>
             <p>Wissen entdecken. Zusammenhänge verstehen. Neues lernen.</p>
-
             <form id="searchForm" role="search">
                 <button id="searchButton" type="submit" aria-label="Inhalte suchen">
-                    <img src="https://github.com/Pas-st/SONshine-Wiki/blob/Arbeitspaket-2-(Website-Layout)/magnifying%20glass.png?raw=true"
-                        alt="">
+                    <img src="https://github.com/Pas-st/SONshine-Wiki/blob/Arbeitspaket-2-(Website-Layout)/magnifying%20glass.png?raw=true" alt="Suche">
                 </button>
-
-                <input id="searchInput" type="search" placeholder="Wonach suchst du?"
-                    aria-label="Lerninhalte auf dieser Startseite durchsuchen" aria-controls="searchResults">
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Wonach suchst du?"
+                    aria-label="Lerninhalte auf dieser Startseite durchsuchen"
+                    aria-controls="searchResults">
             </form>
             <p id="searchStatus" aria-live="polite"></p>
         </div>
@@ -42,76 +60,49 @@
             <div class="section-heading">
                 <p class="eyebrow">Finde deinen Einstieg</p>
                 <h2 id="topicsHeading">Themen entdecken</h2>
-                <p>Wähle einen Bereich und starte deine Entdeckungsreise.</p>
+                <p>Wähle eine Lorem-Unterseite und entdecke die Inhalte.</p>
             </div>
 
             <div class="card-grid" id="searchResults">
-                <a class="content-card topic-card math-card searchable-card" href="mathematik.html"
-                    data-search="mathematik zahlen rechnen geometrie formeln">
-                    <span class="card-icon" aria-hidden="true"><i class="fa fa-calculator"></i></span>
-                    <h3>Mathematik</h3>
-                    <p>Zahlen, Formen und spannende Lösungen verständlich entdecken.</p>
-                    <span class="card-link">Themenbereich öffnen <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+                <a
+                    class="content-card topic-card searchable-card"
+                    href="lorem-1.html"
+                    data-search="lorem eins unterseite thema beispiel">
+                    <span class="card-icon" aria-hidden="true">
+                        <i class="fa fa-book"></i>
+                    </span>
+                    <h3>Lorem-Unterseite 1</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <span class="card-link">
+                        Unterseite öffnen
+                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    </span>
                 </a>
-                <a class="content-card topic-card biology-card searchable-card" href="biologie.html"
-                    data-search="biologie natur tiere pflanzen körper leben">
-                    <span class="card-icon" aria-hidden="true"><i class="fa fa-leaf"></i></span>
-                    <h3>Biologie</h3>
-                    <p>Die Natur, Lebewesen und ihren faszinierenden Aufbau kennenlernen.</p>
-                    <span class="card-link">Themenbereich öffnen <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-                </a>
-                <a class="content-card topic-card computer-card searchable-card" href="informatik.html"
-                    data-search="informatik computer programmieren technologie">
-                    <span class="card-icon" aria-hidden="true"><i class="fa fa-code"></i></span>
-                    <h3>Informatik</h3>
-                    <p>Verstehen, wie Computer funktionieren und Programme entstehen.</p>
-                    <span class="card-link">Themenbereich öffnen <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-                </a>
-            </div>
-            <p class="empty-search" id="searchEmpty" hidden>Keine passenden Inhalte auf dieser Startseite gefunden.</p>
-        </section>
-
-        <section class="content-section featured-section" aria-labelledby="featuredHeading">
-            <div class="section-heading">
-                <p class="eyebrow">Gut zu wissen</p>
-                <h2 id="featuredHeading">Beliebte Einstiege</h2>
-                <p>Ein paar Ideen, mit denen du direkt weiterlernen kannst.</p>
-            </div>
-            <div class="featured-grid">
-                <a class="featured-card searchable-card" href="mathematik.html"
-                    data-search="rechnen alltag mathematik zahlen">
-                    <span class="featured-label">Mathematik</span>
-                    <h3>Mathematik im Alltag entdecken</h3>
-                    <span class="card-link">Zum Themenbereich <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-                </a>
-                <a class="featured-card searchable-card" href="biologie.html"
-                    data-search="ökosysteme natur tiere pflanzen biologie">
-                    <span class="featured-label">Biologie</span>
-                    <h3>Zusammenhänge in der Natur verstehen</h3>
-                    <span class="card-link">Zum Themenbereich <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-                </a>
-                <a class="featured-card searchable-card" href="informatik.html"
-                    data-search="programmieren code informatik computer">
-                    <span class="featured-label">Informatik</span>
-                    <h3>Die Welt des Programmierens kennenlernen</h3>
-                    <span class="card-link">Zum Themenbereich <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+                <a
+                    class="content-card topic-card searchable-card"
+                    href="lorem-2.html"
+                    data-search="lorem zwei unterseite thema beispiel">
+                    <span class="card-icon" aria-hidden="true">
+                        <i class="fa fa-book"></i>
+                    </span>
+                    <h3>Lorem-Unterseite 2</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <span class="card-link">
+                        Unterseite öffnen
+                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    </span>
                 </a>
             </div>
-        </section>
-
-        <section class="connection-banner" aria-labelledby="connectionHeading">
-            <div>
-                <p class="eyebrow">Wissen verbindet</p>
-                <h2 id="connectionHeading">Ein Thema führt zum nächsten.</h2>
-                <p>Entdecke verschiedene Bereiche und finde neue Zusammenhänge.</p>
-            </div>
-            <a href="informatik.html">Lernen beginnt hier <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+            <p class="empty-search" id="searchEmpty" hidden>
+                Keine passenden Themen gefunden.
+            </p>
         </section>
     </main>
     <footer>
-        <div id="fußleiste">SONshine Wiki <span aria-hidden="true">·</span> Gemeinsam lernen und stark in die Zukunft gehen.</div>
+        <div id="fußleiste">
+            SONshine Wiki <span aria-hidden="true">·</span>
+            Gemeinsam lernen und stark in die Zukunft gehen.
+        </div>
     </footer>
-
 </body>
-
 </html>
