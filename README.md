@@ -7,7 +7,7 @@ Ziel: Die Website im Informatikunterricht Schritt für Schritt programmieren.
 
  3.2: Grundgerüst der Startseite schreiben (HTML-Basiscode anlegen).  
  
-3.3: Menüleiste bauen (Logo einfügen und Links zu allen Unterseiten im Header platzieren).  
+3.3: Menüleiste bauen (Logo einfügen und Links zu allen Unterseiten im Main-Element platzieren).  
 
  3.4: Startseite mit Text aus Arbeitspaket 1 befüllen (Willkommenstext, Schulprofil etc).  
 
