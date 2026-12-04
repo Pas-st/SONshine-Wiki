@@ -1,108 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SONshine Wiki</title>
     <script>
-        const localCSS = document.createElement("link");
+      const localCSS = document.createElement("link");
 
-        localCSS.rel = "stylesheet";
-        localCSS.href = "style.css";
+      localCSS.rel = "stylesheet";
+      localCSS.href = "style.css";
 
-        localCSS.onerror = function () {
-            console.warn("Lokale style.css nicht gefunden. Lade CDN-Version.");
+      localCSS.onerror = function () {
+        console.warn("Lokale style.css nicht gefunden. Lade CDN-Version.");
 
-            const cdnCSS = document.createElement("link");
-            cdnCSS.rel = "stylesheet";
-            cdnCSS.href =
-                "https://cdn.jsdelivr.net/gh/Pas-st/SONshine-Wiki@Arbeitspaket-3-(Programmieren)/SONshine-Wiki%20Code/style.css";
+        const cdnCSS = document.createElement("link");
+        cdnCSS.rel = "stylesheet";
+        cdnCSS.href =
+          "https://cdn.jsdelivr.net/gh/Pas-st/SONshine-Wiki@Arbeitspaket-3-(Programmieren)/SONshine-Wiki%20Code/style.css";
 
-            document.head.appendChild(cdnCSS);
-        };
+        document.head.appendChild(cdnCSS);
+      };
 
-        document.head.appendChild(localCSS);
+      document.head.appendChild(localCSS);
     </script>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
     <script src="main.js" defer></script>
-</head>
+  </head>
 
-<body>
+  <body>
     <header>
-        <div id="headerTop">
-            <img id="logo" src="https://github.com/Pas-st/SONshine-Wiki/blob/Arbeitspaket-2-(Website-Layout)/SONshine-Wiki%20LOGO.png?raw=true" alt="SONshine Wiki Logo">
+      <div id="headerTop">
+        <img
+          id="logo"
+          src="https://github.com/Pas-st/SONshine-Wiki/blob/Arbeitspaket-2-(Website-Layout)/SONshine-Wiki%20LOGO.png?raw=true"
+          alt="SONshine Wiki Logo"
+        />
 
-            <div id="unterseiten"></div>
-        </div>
+        <div id="unterseiten"></div>
+      </div>
 
-        <div id="hero">
-            <h1 id="motto">Gemeinsam lernen und stark in die Zukunft gehen.</h1>
-            <p>Wissen entdecken. Zusammenhänge verstehen. Neues lernen.</p>
-            <form id="searchForm" role="search">
-                <button id="searchButton" type="submit" aria-label="Inhalte suchen">
-                    <img src="https://github.com/Pas-st/SONshine-Wiki/blob/Arbeitspaket-2-(Website-Layout)/magnifying%20glass.png?raw=true" alt="Suche">
-                </button>
-                <input
-                    id="searchInput"
-                    type="search"
-                    placeholder="Wonach suchst du?"
-                    aria-label="Lerninhalte auf dieser Startseite durchsuchen"
-                    aria-controls="searchResults">
-            </form>
-            <p id="searchStatus" aria-live="polite"></p>
-        </div>
+      <div id="hero">
+        <h1 id="motto">Gemeinsam lernen und stark in die Zukunft gehen.</h1>
+        <p>Wissen entdecken. Zusammenhänge verstehen. Neues lernen.</p>
+        <form id="searchForm" role="search">
+          <button id="searchButton" type="submit" aria-label="Inhalte suchen">
+            <img
+              src="https://github.com/Pas-st/SONshine-Wiki/blob/Arbeitspaket-2-(Website-Layout)/magnifying%20glass.png?raw=true"
+              alt="Suche"
+            />
+          </button>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Suche"
+            aria-label="Lerninhalte auf dieser Startseite durchsuchen"
+            aria-controls="searchResults"
+          />
+        </form>
+        <p id="searchStatus" aria-live="polite"></p>
+      </div>
     </header>
 
     <main>
-        <section class="content-section" aria-labelledby="topicsHeading">
-            <div class="section-heading">
-                <p class="eyebrow">Finde deinen Einstieg</p>
-                <h2 id="topicsHeading">Themen entdecken</h2>
-                <p>Wähle eine Lorem-Unterseite und entdecke die Inhalte.</p>
-            </div>
+      <section class="content-section" aria-labelledby="topicsHeading">
+        <div class="section-heading">
+          <p class="eyebrow">über unsere Schule</p>
+          <h2 id="topicsHeading">Was macht unsere Schule aus?</h2>
+          <p>Divers, super Schulleiter, zwei moderne PC-Kabinette mit Laptops, eine Lehrküche, zwei Werkstätten, ein Nähkabinett, eine schuleigene Mensa mit Essbereich, unsere Klassenzimmer sind mit digitalen Displays ausgestattet, dazu ist die Schule auch mit 160 iPads ausgestattet. Zudem wir haben einen 1.500 m² großen Schulhof!</p>
+        </div>
 
-            <div class="card-grid" id="searchResults">
-                <a
-                    class="content-card topic-card searchable-card"
-                    href="https://oqpqg5.mimo.run/lorem-1.html"
-                    data-search="lorem eins unterseite thema beispiel">
-                    <span class="card-icon" aria-hidden="true">
-                        <i class="fa fa-book"></i>
-                    </span>
-                    <h3>Lorem-Unterseite 1</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                    <span class="card-link">
-                        Unterseite öffnen
-                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                    </span>
-                </a>
-                <a
-                    class="content-card topic-card searchable-card"
-                    href="https://oqpqg5.mimo.run/lorem-2.html"
-                    data-search="lorem zwei unterseite thema beispiel">
-                    <span class="card-icon" aria-hidden="true">
-                        <i class="fa fa-book"></i>
-                    </span>
-                    <h3>Lorem-Unterseite 2</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                    <span class="card-link">
-                        Unterseite öffnen
-                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                    </span>
-                </a>
-            </div>
-            <p class="empty-search" id="searchEmpty" hidden>
-                Keine passenden Themen gefunden.
-            </p>
-        </section>
+        <div class="card-grid" id="searchResults">
+          <a
+            class="content-card topic-card searchable-card"
+            href="https://oqpqg5.mimo.run/allgemeine-infos.html"
+            data-search="lorem eins unterseite thema beispiel">
+            
+            <h3>Allgemeine Infos</h3>
+            <span class="card-link">
+              öffnen
+              <i class="fa fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </a>
+          <a
+            class="content-card topic-card searchable-card"
+            href="https://oqpqg5.mimo.run/gta-angebote.html"
+            data-search="lorem zwei unterseite thema beispiel">
+            
+            <h3>GTA - Angebote</h3>
+            <span class="card-link">
+             öffnen
+              <i class="fa fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </a>
+        </div>
+        <p class="empty-search" id="searchEmpty" hidden>
+          Keine passenden Themen gefunden.
+        </p>
+      </section>
     </main>
     <footer>
-        <div id="fußleiste">
-            SONshine Wiki <span aria-hidden="true">·</span>
-            Gemeinsam lernen und stark in die Zukunft gehen.
-        </div>
+      <div id="fußleiste">
+        SONshine Wiki <span aria-hidden="true">·</span>
+        Gemeinsam lernen und stark in die Zukunft gehen.
+      </div>
     </footer>
-</body>
+  </body>
 </html>
