@@ -478,3 +478,25 @@ footer {
         text-align: center;
     }
 }
+ table {
+      width: 100%;
+      max-width: 600px;
+      border-collapse: collapse; /* Verbindet doppelte Linien zu einem sauberen Gitter */
+      outline: 3px solid #A1A7FF; /* Äußere Outline um die gesamte Tabelle */
+      outline-offset: 4px;        /* Abstand zwischen Tabelle und Outline */
+    }
+
+    th, td {
+      border: 2px solid #cccccc;  /* Innere Gitterlinien der Zellen */
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f0f4f8;
+      font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fafafa;  /* Dezente Zebra-Streifen */
+    }
